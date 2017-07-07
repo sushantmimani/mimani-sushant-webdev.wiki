@@ -1,3 +1,3 @@
 # Design
 
-![](/Users/sushantmimani/Desktop/Design.png)
+![](https://github.com/sushantmimani/mimani-sushant-webdev/blob/master/Design.png)
